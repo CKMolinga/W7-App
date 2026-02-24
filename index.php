@@ -1,2 +1,2 @@
 <?php
-echo "Hello, " . getenv('APP_NAME') . "!";
+echo "Hello, World!" . getenv('APP_NAME') . "!";
